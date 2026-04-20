@@ -1,0 +1,136 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;}
+  header{
+      background: linear-gradient(90deg, #1e3c72, #1e3865);
+  font-size: 1.5em;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  box-shadow: 0 0 15px red;
+  justify-content: space-between;
+  }
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: gainsboro;
+  color: black;
+  line-height: 1.5;
+}
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 15px;}
+nav {
+  background: #444;
+list-style: none;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 0 15px red;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+}
+.nav-links {
+  display: flex;
+  justify-content: center;
+  gap: 0.5remrem;
+  padding: 1rem;}
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 5px 10px;
+  transition: 0.3s;}
+.nav-links a:hover {
+  color: red;
+  transform: translateY(-2px);}
+section {
+  padding: 3rem 0;
+  border-bottom: 1px solid blue;}
+.section-title {
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+  padding-left: 15px;
+  color: gold;}
+.home-box {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 8px (0,0,0,0.1);}
+.home-box h2 {
+  background-color: white;
+  color: black;
+  margin-bottom: 1rem;}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: darkslateblue;
+  border-radius: 8px;
+  overflow: hidden;
+  padding: 1.5rem;
+}
+th {
+  font-size: 15px;
+  background: darkslateblue;
+  color: black;
+  padding: 10px;
+  text-align: left;}
+
+.grid-2, .skills-grid, .project-grid, .contact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;}
+.card {
+  background: darkslateblue;
+  border-radius: 12px;
+  padding: 1.2rem;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+  transition: 0.3s;}
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);}
+.card h3 {
+  color: rebeccapurple;
+  margin-bottom: 0.8rem;
+  font-size: 1.3rem;}
+.skill-list {
+  list-style: none;
+  margin-top: 0.5rem;}
+.skill-list li {
+  margin-bottom: 0.5rem;
+  display: flex;
+  align-items: center;
+  gap: 8px;}
+.project-title {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: black;
+  margin-bottom: 0.5rem;}
+.project-meta {
+  font-size: 0.8rem;
+  margin-top: 0.5rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid black;}
+.contact-line {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid black;}
+  p {
+background: darkslateblue;
+  text-align: center;
+  font-size: 16px;}
+.footer {
+  background: green;
+  color: white;
+  text-align: center;
+  padding: 1.5rem 0;}
+.footer-info {
+  margin-top: 0.3rem;
+  font-size: 0.8rem;
+  opacity: 0.9;
+}
